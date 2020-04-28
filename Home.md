@@ -7,7 +7,7 @@ This library is a port of the popular JavaScript library [Lodash](https://lodash
 Several key changes have been made as of GML2.3 that fundamentally change how GML should be written. GMLodash was written with the following changes in mind.
  - Data Structures (ds_*) are *not* deprecated, however, their usage is discouraged in favor of arrays and structs, as these are natively Garbage Collected.
  - Structs should be used in place of maps.
- - Arrays should be used in place of structs.
+ - Arrays should be used in place of lists.
 
 ## Data Structures in GMLodash
 For all intents and purposes, GMLodash sees a `ds_map` and `struct`, and `ds_list` and `array` as the same thing.
