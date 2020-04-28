@@ -3,8 +3,6 @@ v1.0.0
 
 This library is a port of the popular JavaScript library [Lodash](https://lodash.com/) to GML 2.3.  The intent is to be a utility library that enables a functional programming workflow. Not dissimilar to C#'s LINQ, or Python's List Comprehension.
 
-# Overview
-
 ## Idiomatic GML 2.3
 Several key changes have been made as of GML2.3 that fundamentally change how GML should be written. GMLodash was written with the following changes in mind.
  - Data Structures (ds_*) are *not* deprecated, however, their usage is discouraged in favor of arrays and structs, as these are natively Garbage Collected.
